@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+ body {
+  @apply text-black transition-colors duration-300 bg-white;
+}
+.dark body {
+  @apply text-white bg-gray-900;
+}

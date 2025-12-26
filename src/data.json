@@ -1,0 +1,20 @@
+[
+  { "id": 1, "title": "HTML", "type": "front", "level": 95, "icon": "FaHtml5" },
+  { "id": 2, "title": "CSS", "type": "front", "level": 90, "icon": "FaCss3Alt" },
+  { "id": 3, "title": "JavaScript", "type": "front", "level": 85, "icon": "FaJs" },
+  { "id": 3, "title": "typeScript", "type": "front", "level": 85, "icon": "FaJs" },
+  { "id": 3, "title": "nextScript", "type": "front", "level": 60, "icon": "FaJs" },
+  { "id": 4, "title": "React", "type": "front", "level": 80, "icon": "FaReact" },
+  { "id": 5, "title": "Tailwind CSS", "type": "front", "level": 85, "icon": "FaCss3Alt" },
+  { "id": 6, "title": "Bootstrap", "type": "front", "level": 80, "icon": "FaBootstrap" },
+
+  { "id": 7, "title": "Laravel", "type": "backend", "level": 85, "icon": "FaLaravel" },
+   { "id": 10, "title": "PHP", "type": "backend", "level": 80, "icon": "FaPhp" },
+  { "id": 11, "title": "MySQL", "type": "backend", "level": 80, "icon": "FaDatabase" },
+
+  { "id": 13, "title": "Git", "type": "tools", "level": 90, "icon": "FaGitAlt" },
+  { "id": 15, "title": "VS Code", "type": "tools", "level": 95, "icon": "FaCode" },
+  { "id": 16, "title": "NPM", "type": "tools", "level": 85, "icon": "FaNpm" },
+  { "id": 17, "title": "Figma", "type": "tools", "level": 80, "icon": "FaFigma" },
+  { "id": 18, "title": "Postman", "type": "tools", "level": 85, "icon": "FaServer" }
+]
