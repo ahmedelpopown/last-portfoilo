@@ -39,14 +39,17 @@ const App = () => {
     <>
       <Navbar darkMode={darkMode} setDarkMode={setDarkMode} />
       <AppBackground darkMode={darkMode} />
-      <LandingPage />
+      <LandingPage id="home" />
       <SectionsContainer id="about" bgClass="" extraClass="text-white">
         <AboutUsSection />
       </SectionsContainer>
       <SectionsContainer id="skills" bgClass="" extraClass="text-white">
         <SkillsSection />
       </SectionsContainer>
-      <ProjectsScroll />
+      <SectionsContainer id="projects">
+          <ProjectsScroll     />
+      </SectionsContainer>
+   
     </>
   );
 };

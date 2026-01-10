@@ -5,7 +5,7 @@ import WaveSvg from '../svg/WaveSvg'
 import { gsap } from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import clsx from 'clsx'
-
+import image from "../assets/image.jpg"
 gsap.registerPlugin(ScrollTrigger)
 
 const AboutUsSection = () => {
@@ -82,9 +82,11 @@ const AboutUsSection = () => {
         <h2 className="mb-6 text-5xl font-bold leading-tight">
           About <span className="text-cyan-400">Us</span>
         </h2>
-        <p className="max-w-xl text-lg leading-relaxed text-white/90">
-          نحن فريق متخصص في بناء مشاريع FullStack حديثة باستخدام React وLaravel.
-          نركز على الأداء، التجربة البصرية، وسهولة الاستخدام بدون تعقيد فارغ.
+        <p className="max-w-xl text-xl leading-relaxed text-black dark:text-white/90">
+Junior Backend Developer with a Bachelor’s degree in Business Information Systems. Skilled in Laravel, MySQL, 
+SQL, OOP, SOLID, REST APIs, basic System Design, and Design Patterns.
+Built real-world systems including e-commerce, management, and booking platforms.
+Have working knowledge of React for frontend integration 
         </p>
       </motion.div>
 
@@ -99,7 +101,7 @@ const AboutUsSection = () => {
         <div className="relative w-[80%] md:w-[70%] h-[500px]">
           <img
             ref={imageRef}
-            src="/src/assets/image.jpg"
+            src={image}
             alt="About us"
             className="object-cover w-full h-full shadow-2xl rounded-2xl"
             style={{

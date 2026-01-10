@@ -14,8 +14,8 @@ useEffect(() => {
   localStorage.setItem('darkMode', darkMode);
 }, [darkMode]);
 
-  const menuItems = ['Home', 'About', 'Projects', 'Contact']
-
+  const menuItems = ["home", 'About', 'Projects',"skills", 'Contact']
+const [open, setOpen]=useState(false)
   return (
     <nav className="fixed top-0 z-50 flex justify-center py-4 mt-10 bg-white rounded-full shadow-lg left-[30%] w-max backdrop-blur-md dark:bg-gray-900/20">
       {/* Navbar container محدد العرض على النص فقط */}

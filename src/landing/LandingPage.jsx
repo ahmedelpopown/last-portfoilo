@@ -5,13 +5,21 @@ import { Typewriter } from 'react-simple-typewriter'
 import { FaLinkedin, FaGithub, FaFileAlt } from 'react-icons/fa';
 
 const links = [
-  { name: 'LinkedIn', href: 'https://linkedin.com/in/username', icon: <FaLinkedin /> },
-  { name: 'GitHub', href: 'https://github.com/username', icon: <FaGithub /> },
-  { name: 'CV', href: '/cv.pdf', icon: <FaFileAlt /> },
+  { name: 'LinkedIn', href: 'https://www.linkedin.com/in/ahmed--abdeldaym/', icon: <FaLinkedin />  },
+  { name: 'GitHub', href: 'https://github.com/ahmedelpopown', icon: <FaGithub />  },
+  { name: 'CV', href: '../assets/Ahmed-Abdel-Dayem.pdf', icon: <FaFileAlt />  ,type: 'cv'  },
 ];
 const LandingPage = () => {
-    // const [scrollY, setScrollY] = useState(0)
-  
+    const [scrollY, setScrollY] = useState(0)
+  useEffect(() => {
+  const handleScroll = () => {
+    setScrollY(window.scrollY);
+  };
+
+  window.addEventListener('scroll', handleScroll);
+
+  return () => window.removeEventListener('scroll', handleScroll);
+}, []);
  
  
   return (
@@ -35,16 +43,17 @@ const LandingPage = () => {
 
        <div className="flex flex-col justify-center gap-4 mt-10 md:flex-row">
       {links.map(link => (
-        <a
-          key={link.name}
-          href={link.href}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="flex items-center gap-2 px-4 py-2 font-medium text-gray-800 transition-colors bg-gray-100 rounded-lg shadow-md dark:bg-gray-800 dark:text-gray-100 hover:bg-blue-500 hover:text-white"
-        >
-          {link.icon}
-          <span>{link.name}</span>
-        </a>
+    <a
+  key={link.name}
+  href={link.href}
+  target='_blank'
+  // download={link.type === "cv"}
+  rel="noopener noreferrer"
+  className="flex items-center gap-2 px-4 py-2 font-medium text-gray-800 transition-colors bg-gray-100 rounded-lg shadow-md dark:bg-gray-800 dark:text-gray-100 hover:bg-blue-500 hover:text-white"
+>
+  {link.icon}
+  <span>{link.name}</span>
+</a>
       ))}
     </div>
         </motion.div>
@@ -67,12 +76,12 @@ const LandingPage = () => {
           </motion.div>
 
           {/* الصورة الشخصية */}
-          <motion.img
-            src={imageSrc}
-            alt="Profile"
-            className="z-10 rounded-full shadow-2xl w-72 h-84"
-            style={{ transform: `translateY(${scrollY * 0.3}px)` }}
-          />
+       <motion.img
+  src={imageSrc}
+  alt="Profile"
+  className="z-10 rounded-full shadow-2xl w-72 h-84"
+  style={{ transform: `translateY(${scrollY * 0.3}px)` }}
+/>
         </div>
       </section>
   )

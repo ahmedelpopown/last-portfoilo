@@ -17,12 +17,7 @@ const ProjectsScroll = () => {
     image: image1,
     links: { live: "https://example.com", github: "https://github.com/..." },
   },
-  {
-    title: "Dashboard System",
-    description: "Admin dashboard with analytics",
-    image: "/projects/dashboard.jpg",
-    links: { live: "#", github: "#" },
-  },
+ 
   {
     title: "Portfolio Website",
     description: "Personal portfolio built with React",
@@ -120,8 +115,8 @@ const ProjectsScroll = () => {
  
 
   return (
- <>
-    <section ref={containerRef} className="relative min-h-screen text-white ">
+ <main className="flex flex-col justify-between w-[95%] px-4 ">
+    <section ref={containerRef} id="projects" className="relative flex flex-col min-h-screen gap-8 text-white ">
       {projects.map((project, i) => (
         <div
           id={`project-${i}`}
@@ -208,7 +203,7 @@ const ProjectsScroll = () => {
         </AnimatePresence>
       </div>
     </section>
- </>
+ </main>
   );
 };
 
